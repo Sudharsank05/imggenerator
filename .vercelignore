@@ -1,0 +1,6 @@
+# Streamlit files are not needed on Vercel
+app.py
+requirements.txt
+requirements-dev.txt
+tests/
+.env
